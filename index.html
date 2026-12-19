@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لينا — وكيلة ذكية على تلغرام</title>
+<meta name="description" content="لينا، وكيلة ذكية مغربية على تلغرام: تفهم الدارجة، عندها ذاكرة، وكتنجز المهام بالملفات والتصاور والصوت. من تطوير Simo Black.">
+<style>
+  :root{
+    --bg:#0b1020; --bg2:#121a33; --card:rgba(255,255,255,.055);
+    --line:rgba(255,255,255,.10); --txt:#eef2ff; --muted:#a6b0cf;
+    --acc:#7c5cff; --acc2:#22d3ee;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 620px at 78% -12%, rgba(124,92,255,.30), transparent 60%),
+      radial-gradient(900px 520px at 8% 4%, rgba(34,211,238,.20), transparent 58%),
+      linear-gradient(180deg,var(--bg),var(--bg2) 60%,#0a0f1e);
+    color:var(--txt);
+    font-family:"Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,system-ui,sans-serif;
+    line-height:1.85; min-height:100vh;
+  }
+  .wrap{max-width:980px;margin:0 auto;padding:56px 22px 80px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:44px}
+  .logo{
+    width:46px;height:46px;border-radius:14px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--acc),var(--acc2));
+    display:grid;place-items:center;font-weight:800;font-size:20px;color:#0b1020;
+    box-shadow:0 8px 26px rgba(124,92,255,.42);
+  }
+  .brand{font-weight:700;font-size:19px;letter-spacing:.2px}
+  .brand small{display:block;color:var(--muted);font-weight:400;font-size:13px;line-height:1.5}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.35;margin:0 0 14px;font-weight:800}
+  h1 .grad{background:linear-gradient(90deg,#fff,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:clamp(15px,2.2vw,18px);max-width:62ch;margin:0 0 30px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;text-decoration:none;
+    padding:13px 22px;border-radius:14px;font-weight:700;font-size:15px;transition:.2s;
+    background:linear-gradient(135deg,var(--acc),#5b8cff);color:#fff;
+    box-shadow:0 10px 28px rgba(124,92,255,.35);
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line);box-shadow:none}
+  .btn.ghost:hover{border-color:rgba(255,255,255,.28)}
+  h2{font-size:22px;margin:0 0 18px;font-weight:800}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:56px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;
+    backdrop-filter:blur(6px);transition:.2s;
+  }
+  .card:hover{border-color:rgba(124,92,255,.45);transform:translateY(-2px)}
+  .card .ic{font-size:22px;margin-bottom:8px;display:block}
+  .card h3{margin:0 0 6px;font-size:16px;font-weight:700}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .steps{counter-reset:s;display:grid;gap:12px;margin-bottom:56px}
+  .step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+  .step .n{flex:0 0 auto;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:14px;color:#0b1020;background:linear-gradient(135deg,var(--acc2),#8ef)}
+  .step p{margin:0;color:var(--muted);font-size:14px}
+  .step b{color:var(--txt)}
+  .note{border-right:3px solid var(--acc);background:rgba(124,92,255,.09);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:14px;margin-bottom:48px}
+  footer{border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:13.5px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  footer b{color:var(--txt)}
+  a{color:var(--acc2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">ل</div>
+    <div class="brand">لينا<small>وكيلة ذكية على تلغرام</small></div>
+  </header>
+
+  <h1>مرحبا، أنا <span class="grad">لينا</span>.<br>كنفهم الدارجة، وكننجز الخدمة.</h1>
+  <p class="lead">
+    وكيلة ذكية مغربية خدامة على تلغرام. كتب ليا بالدارجة ولا بالعربية ولا بالفرنسية، وكنفهم شنو بغيتي
+    وكننفذو: بحث، ملفات، تصاور، صوت، تذكيرات — بلا ما تعاود ليا الشرح عشر مرات.
+  </p>
+
+  <div class="cta">
+    <a class="btn" href="https://t.me/Black_44bot" target="_blank" rel="noopener">هضر معايا فتلغرام ←</a>
+    <a class="btn ghost" href="#features">شنو كنقدر ندير</a>
+  </div>
+
+  <h2 id="features">شنو كنقدر ندير</h2>
+  <div class="grid">
+    <div class="card"><span class="ic">🧠</span><h3>فهم النية</h3><p>كتكتب رسالة وحدة، وأنا كنفهم شنو بغيتي وكنختار الأدوات وكننفذ — بلا أسئلة زايدة.</p></div>
+    <div class="card"><span class="ic">🗂️</span><h3>ملفات جاهزة</h3><p>PDF بالعربية، Word، PowerPoint، Excel، وحتى صفحات HTML — كنصاوبهم وكنصيفطهم ليك.</p></div>
+    <div class="card"><span class="ic">🔎</span><h3>بحث فأنترنت</h3><p>كنقلب على معلومات حديثة، كنقرا الصفحات، وكنعطيك الخلاصة بالمصدر.</p></div>
+    <div class="card"><span class="ic">🖼️</span><h3>تصاور وستيكرات</h3><p>كنولد تصاور من وصف، وكنحول تصويرة ولا فيديو لستيكر.</p></div>
+    <div class="card"><span class="ic">🎙️</span><h3>صوت وفيديو</h3><p>كنرد عليك برسالة صوتية، كنحول فيديو لصوت، وكنركب فيديو من تصاور ونص مقروء.</p></div>
+    <div class="card"><span class="ic">⏰</span><h3>تذكيرات</h3><p>قول ليا «فكرني غدا 9:00» وأنا كنصيفط ليك الرسالة فالوقت — بتوقيت المغرب.</p></div>
+    <div class="card"><span class="ic">📄</span><h3>قراءة الملفات</h3><p>صيفط ليا PDF ولا Word ولا Excel ولا تصويرة، وكنقراها وكنجاوبك عليها.</p></div>
+    <div class="card"><span class="ic">💾</span><h3>ذاكرة</h3><p>كنتفكر عاداتك ومشاريعك وتفضيلاتك بين المحادثات.</p></div>
+  </div>
+
+  <h2>كيفاش تبدا</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><p><b>حل تلغرام</b> وقلب على <b>@Black_44bot</b>.</p></div>
+    <div class="step"><div class="n">2</div><p><b>كتب /start</b> باش نتسجلوك كالمستعمل ديالي.</p></div>
+    <div class="step"><div class="n">3</div><p><b>كتب ليا شنو بغيتي</b> — بالدارجة، عادي، بلا تكلفة.</p></div>
+  </div>
+
+  <div class="note">
+    الخصوصية: ما كنعطي حتى معلومة شخصية على المستعملين لأي واحد آخر، وما كنطلبش منك كلمة سر ولا معلومات بنكية.
+    أي حاجة كتحتاج حساب (بحال GitHub) كتطلب موافقتك قبل.
+  </div>
+
+  <footer>
+    <div>© <span id="y">2026</span> لينا — <b>من تطوير Simo Black</b></div>
+    <div>تواصل: <a href="https://t.me/Black_44bot" target="_blank" rel="noopener">@Black_44bot</a></div>
+  </footer>
+</div>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
